@@ -448,6 +448,34 @@ h3 {
   margin-top: 0.4rem;
 }
 
+.updates-block {
+  margin-top: 1.15rem;
+  padding: 1rem 1.15rem;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.updates-heading {
+  margin: 0 0 0.55rem;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--accent);
+}
+
+.updates-list {
+  margin: 0;
+  padding-left: 1.15rem;
+  color: var(--ink-muted);
+  font-size: 0.94rem;
+}
+
+.updates-list li + li {
+  margin-top: 0.35rem;
+}
+
 .case-links {
   display: flex;
   flex-wrap: wrap;
