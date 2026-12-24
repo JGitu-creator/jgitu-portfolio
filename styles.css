@@ -746,4 +746,5 @@ code {
 .skill-strip{list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;margin:1.25rem 0 0;padding:0}
 .skill-strip li{padding:.3rem .75rem;border:1px solid var(--accent);border-radius:999px;font-size:.85rem;color:var(--accent);background:rgba(15,82,87,.06)}
 @media (max-width:640px){.updates-block{padding:1rem}.skill-strip li{font-size:.8rem}}
-.hero-actions{margin-top:1.75rem}
+.hero-actions{margin-top:1.75rem;gap:0.625rem}
+.hero-actions .btn{white-space:nowrap}
